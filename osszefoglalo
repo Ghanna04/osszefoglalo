@@ -1,0 +1,138 @@
+export default function InternetSafetySite() {
+  const sections = [
+    {
+      title: "Jelszóbiztonság 🔒",
+      text: "Használj hosszú, egyedi jelszavakat minden fiókhoz, és kapcsolj be kétlépcsős azonosítást.",
+      tips: [
+        "Legalább 12 karakteres jelszó",
+        "Ne használd ugyanazt több helyen",
+        "Használj jelszókezelőt"
+      ]
+    },
+    {
+      title: "Személyes adatok védelme 🛡️",
+      text: "Soha ne oszd meg nyilvánosan érzékeny adataidat, például címedet vagy bankkártyaadataidat.",
+      tips: [
+        "Figyelj az adatvédelmi beállításokra",
+        "Csak megbízható oldalakon adj meg adatokat",
+        "Kerüld a túl sok információ megosztását"
+      ]
+    },
+    {
+      title: "Adathalászat felismerése 🎣",
+      text: "Az adathalász üzenetek gyakran sürgetnek vagy gyanús linkeket tartalmaznak.",
+      tips: [
+        "Ellenőrizd a feladó címét",
+        "Ne kattints gyanús linkekre",
+        "Mindig ellenőrizd a weboldal címét"
+      ]
+    },
+    {
+      title: "Eszközvédelem 🖥️",
+      text: "Tartsd naprakészen az eszközeidet és használj vírusvédelmet.",
+      tips: [
+        "Frissítsd rendszeresen a szoftvereket",
+        "Használj vírusirtót",
+        "Zárold le az eszközeidet jelkóddal"
+      ]
+    },
+    {
+      title: "Ismeretlenek kezelése 👤",
+      text: "Az interneten nem mindenki az, akinek mondja magát.",
+      tips: [
+        "Ne ossz meg személyes adatokat idegenekkel",
+        "Jelentsd a zaklató vagy gyanús felhasználókat",
+        "Légy óvatos az online barátságokkal"
+      ]
+    },
+    {
+      title: "Közösségi média tudatosság 📱",
+      text: "Gondold át, mit osztasz meg a közösségi oldalakon.",
+      tips: [
+        "Állítsd privátra a profilodat",
+        "Csak ismerősöket jelölj vissza",
+        "Ne ossz meg valós idejű helyadatokat"
+      ]
+    },
+    {
+      title: "Kritikus gondolkodás 💡",
+      text: "Nem minden információ igaz az interneten.",
+      tips: [
+        "Ellenőrizd több forrásból az információt",
+        "Figyelj az álhírekre",
+        "Kérdezz rá, ha valami gyanús"
+      ]
+    },
+    {
+      title: "Biztonságos letöltések ⬇️",
+      text: "Csak hivatalos és megbízható forrásból tölts le fájlokat.",
+      tips: [
+        "Kerüld az ismeretlen programokat",
+        "Ellenőrizd a fájlokat vírusirtóval",
+        "Olvasd el a felhasználói véleményeket"
+      ]
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-white font-sans">
+      <header className="bg-gradient-to-r from-cyan-500 to-blue-700 py-16 px-6 text-center shadow-2xl">
+        <h1 className="text-5xl font-extrabold mb-4">
+          🌐 Biztonságos Internethasználat
+        </h1>
+        <p className="text-xl max-w-3xl mx-auto opacity-95">
+          Tanuld meg, hogyan védd meg magad az interneten! Ez az oldal bemutatja a legfontosabb online biztonsági szabályokat.
+        </p>
+      </header>
+
+      <main className="max-w-7xl mx-auto px-6 py-12 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+        {sections.map((section, index) => (
+          <div
+            key={index}
+            className="bg-slate-900 border border-slate-700 rounded-3xl p-8 shadow-lg hover:scale-105 transition-transform duration-300"
+          >
+            <h2 className="text-2xl font-bold mb-4 text-cyan-300">
+              {section.title}
+            </h2>
+
+            <p className="text-slate-300 mb-5 leading-relaxed">
+              {section.text}
+            </p>
+
+            <ul className="space-y-2">
+              {section.tips.map((tip, tipIndex) => (
+                <li
+                  key={tipIndex}
+                  className="bg-slate-800 rounded-xl px-4 py-3 text-slate-200"
+                >
+                  ✅ {tip}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </main>
+
+      <section className="bg-slate-900 py-16 px-6 mt-10">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-4xl font-bold mb-6 text-cyan-300">
+            Miért fontos az online biztonság?
+          </h2>
+
+          <p className="text-lg text-slate-300 leading-relaxed">
+            Az internet rengeteg lehetőséget kínál, de veszélyeket is rejthet. A tudatos internethasználat segít megvédeni személyes adatainkat, eszközeinket és digitális identitásunkat.
+          </p>
+        </div>
+      </section>
+
+      <footer className="bg-black py-8 text-center text-slate-400 border-t border-slate-800">
+        <p className="text-lg">
+          © 2026 Biztonságos Internethasználat Projekt 💻
+        </p>
+        <p className="mt-2 text-sm">
+          Készítve oktatási célra GitHub Pages publikáláshoz.
+        </p>
+      </footer>
+    </div>
+  );
+}
